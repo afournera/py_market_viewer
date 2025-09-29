@@ -6,7 +6,7 @@ These features reflect techniques applied daily in portfolio monitoring, risk ma
 
 Should you have any remarks, suggestions, or corrections, feel free to contact by via email.
 
-**Author:** Antonin Fournera $-$ Double degree student, Mines de Saint-Étienne & EM Lyon Business School
+**Author:** Antonin Fournera $-$ Double degree student, Mines de Saint-Étienne & EM Lyon Business School  
 **Contact:** fourneraa@gmail.com
 
 # 2. Notes
